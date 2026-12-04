@@ -2,169 +2,149 @@
   "week": "2026-W49",
   "start": "2026-11-30",
   "end": "2026-12-06",
-  "collectedOn": "2026-12-04",
-  "updatedAt": "2026-12-03T15:07:32.784Z",
+  "collectedOn": "2026-12-05",
+  "updatedAt": "2026-12-04T20:56:17.527Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
       "rank": 1,
-      "repo": "backnotprop/plannotator",
-      "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 16308,
-      "forks": 1390,
-      "gained": 1177
+      "repo": "anthropics/formal-math",
+      "desc": "",
+      "lang": "Lean",
+      "color": "#ccc",
+      "stars": 1901,
+      "forks": 245,
+      "gained": 757
     },
     {
       "rank": 2,
-      "repo": "google-labs-code/stitch-skills",
-      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 15997,
-      "forks": 1842,
-      "gained": 2668
+      "repo": "p-e-w/heretic",
+      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 45461,
+      "forks": 8555,
+      "gained": 2043
     },
     {
       "rank": 3,
-      "repo": "GoogleChrome/modern-web-guidance-src",
-      "desc": "Keep your coding agent up to date with the latest web best practices",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 12482,
-      "forks": 785,
-      "gained": 1420
+      "repo": "elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 35235,
+      "forks": 3480,
+      "gained": 10237
     },
     {
       "rank": 4,
-      "repo": "n8n-io/nod",
-      "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 6436,
-      "forks": 936,
-      "gained": 2709
+      "repo": "zhouxiaoka/autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 22048,
+      "forks": 3069,
+      "gained": 4778
     },
     {
       "rank": 5,
-      "repo": "alibaba/open-code-review",
-      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "lang": "Go",
-      "color": "#00ADD8",
-      "stars": 58001,
-      "forks": 4632,
-      "gained": 1678
-    },
-    {
-      "rank": 6,
       "repo": "mvanhorn/last30days-skill",
       "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 80023,
-      "forks": 7364,
-      "gained": 4684
+      "stars": 80640,
+      "forks": 7481,
+      "gained": 4623
+    },
+    {
+      "rank": 6,
+      "repo": "VoltAgent/awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "lang": null,
+      "color": null,
+      "stars": 133147,
+      "forks": 14620,
+      "gained": 3096
     },
     {
       "rank": 7,
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "desc": "Chrome DevTools for coding agents",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 60322,
-      "forks": 4854,
-      "gained": 922
+      "repo": "cathrynlavery/diagram-design",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 79138,
+      "forks": 5542,
+      "gained": 4878
     },
     {
       "rank": 8,
-      "repo": "tradermonty/claude-trading-skills",
-      "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "repo": "HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 9602,
-      "forks": 1529,
-      "gained": 1076
+      "stars": 70945,
+      "forks": 6684,
+      "gained": 4253
     },
     {
       "rank": 9,
-      "repo": "ag-ui-protocol/ag-ui",
-      "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 22546,
-      "forks": 2070,
-      "gained": 808
+      "repo": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "color": "#89e051",
+      "stars": 332781,
+      "forks": 29825,
+      "gained": 6302
     },
     {
       "rank": 10,
-      "repo": "meta/astryx",
-      "desc": "An open source design system that's fully customizable and agent ready",
+      "repo": "google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 34644,
-      "forks": 2696,
-      "gained": 1429
+      "stars": 16443,
+      "forks": 1896,
+      "gained": 2852
     },
     {
       "rank": 11,
-      "repo": "pookjw/HermesEnabler",
-      "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "lang": "Objective-C",
-      "color": "#438eff",
-      "stars": 2774,
-      "forks": 217,
-      "gained": 251
+      "repo": "stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 156326,
+      "forks": 10043,
+      "gained": 14192
     },
     {
       "rank": 12,
-      "repo": "we-promise/sure",
-      "desc": "The personal finance app for everyone (by everyone)",
-      "lang": "Ruby",
-      "color": "#701516",
-      "stars": 18942,
-      "forks": 1609,
-      "gained": 945
+      "repo": "toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 82374,
+      "forks": 6224,
+      "gained": 3284
     },
     {
       "rank": 13,
-      "repo": "obsidianmd/obsidian-skills",
-      "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "lang": "Shell",
-      "color": "#89e051",
-      "stars": 56014,
-      "forks": 3956,
-      "gained": 2082
+      "repo": "yc-software/qm",
+      "desc": "Multiplayer agent harness for teams",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 16255,
+      "forks": 2019,
+      "gained": 436
     },
     {
       "rank": 14,
-      "repo": "dream-num/univer",
-      "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "repo": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 32464,
-      "forks": 2852,
-      "gained": 731
-    },
-    {
-      "rank": 15,
-      "repo": "kajisho5/ffmpeg-skill",
-      "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 13925,
-      "forks": 1093,
-      "gained": 2675
-    },
-    {
-      "rank": 16,
-      "repo": "jiwoochris/artex-global",
-      "desc": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "lang": "Go",
-      "color": "#00ADD8",
-      "stars": 5724,
-      "forks": 4292,
-      "gained": 658
+      "stars": 21629,
+      "forks": 2614,
+      "gained": 1666
     }
   ]
 }

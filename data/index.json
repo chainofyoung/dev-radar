@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-03T15:07:32.784Z",
+  "updatedAt": "2026-12-04T20:56:17.527Z",
   "topN": 7,
   "weeks": [
     {
@@ -52,15 +52,15 @@
       "id": "2026-W49",
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "updatedAt": "2026-12-03T15:07:32.784Z",
+      "updatedAt": "2026-12-04T20:56:17.527Z",
       "top": [
-        "backnotprop/plannotator",
-        "google-labs-code/stitch-skills",
-        "GoogleChrome/modern-web-guidance-src",
-        "n8n-io/nod",
-        "alibaba/open-code-review",
+        "anthropics/formal-math",
+        "p-e-w/heretic",
+        "elementalsouls/Claude-BugHunter",
+        "zhouxiaoka/autoclip",
         "mvanhorn/last30days-skill",
-        "ChromeDevTools/chrome-devtools-mcp"
+        "VoltAgent/awesome-design-md",
+        "cathrynlavery/diagram-design"
       ]
     }
   ],
@@ -138,50 +138,46 @@
     "backnotprop/plannotator": {
       "weeks": [
         "2026-W47",
-        "2026-W48",
-        "2026-W49"
+        "2026-W48"
       ],
       "bestRank": 1,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "stars": 16308
+      "stars": 15537
     },
     "google-labs-code/stitch-skills": {
       "weeks": [
         "2026-W47",
-        "2026-W48",
-        "2026-W49"
+        "2026-W48"
       ],
       "bestRank": 2,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
-      "stars": 15997
+      "stars": 13855
     },
     "GoogleChrome/modern-web-guidance-src": {
       "weeks": [
         "2026-W47",
-        "2026-W48",
-        "2026-W49"
+        "2026-W48"
       ],
       "bestRank": 3,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Keep your coding agent up to date with the latest web best practices",
-      "stars": 12482
+      "stars": 11598
     },
     "alibaba/open-code-review": {
       "weeks": [
         "2026-W47",
-        "2026-W48",
-        "2026-W49"
+        "2026-W48"
       ],
       "bestRank": 4,
       "lang": "Go",
       "color": "#00ADD8",
       "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
-      "stars": 58001
+      "stars": 57054
     },
     "mvanhorn/last30days-skill": {
       "weeks": [
@@ -193,19 +189,18 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 80023
+      "stars": 80640
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "weeks": [
         "2026-W47",
-        "2026-W48",
-        "2026-W49"
+        "2026-W48"
       ],
       "bestRank": 6,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Chrome DevTools for coding agents",
-      "stars": 60322
+      "stars": 59705
     },
     "tradermonty/claude-trading-skills": {
       "weeks": [
@@ -219,14 +214,73 @@
     },
     "n8n-io/nod": {
       "weeks": [
-        "2026-W48",
-        "2026-W49"
+        "2026-W48"
       ],
       "bestRank": 4,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
-      "stars": 6436
+      "stars": 4785
+    },
+    "anthropics/formal-math": {
+      "weeks": [
+        "2026-W49"
+      ],
+      "bestRank": 1,
+      "lang": "Lean",
+      "color": "#ccc",
+      "desc": "",
+      "stars": 1901
+    },
+    "p-e-w/heretic": {
+      "weeks": [
+        "2026-W49"
+      ],
+      "bestRank": 2,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "stars": 45461
+    },
+    "elementalsouls/Claude-BugHunter": {
+      "weeks": [
+        "2026-W49"
+      ],
+      "bestRank": 3,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+      "stars": 35235
+    },
+    "zhouxiaoka/autoclip": {
+      "weeks": [
+        "2026-W49"
+      ],
+      "bestRank": 4,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+      "stars": 22048
+    },
+    "VoltAgent/awesome-design-md": {
+      "weeks": [
+        "2026-W49"
+      ],
+      "bestRank": 6,
+      "lang": null,
+      "color": null,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 133147
+    },
+    "cathrynlavery/diagram-design": {
+      "weeks": [
+        "2026-W49"
+      ],
+      "bestRank": 7,
+      "lang": "HTML",
+      "color": "#e34c26",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars": 79138
     }
   }
 }
