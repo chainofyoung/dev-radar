@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-05T20:36:58.634Z",
+  "updatedAt": "2026-12-06T20:38:13.093Z",
   "topN": 7,
   "weeks": [
     {
@@ -61,6 +61,21 @@
         "zhouxiaoka/autoclip",
         "cathrynlavery/diagram-design",
         "stablyai/orca"
+      ]
+    },
+    {
+      "id": "2026-W50",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "updatedAt": "2026-12-06T20:38:13.093Z",
+      "top": [
+        "anthropics/formal-math",
+        "VoltAgent/awesome-design-md",
+        "p-e-w/heretic",
+        "mvanhorn/last30days-skill",
+        "zhouxiaoka/autoclip",
+        "stablyai/orca",
+        "thesysdev/openui"
       ]
     }
   ],
@@ -183,13 +198,14 @@
       "weeks": [
         "2026-W47",
         "2026-W48",
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ],
       "bestRank": 4,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 81027
+      "stars": 81402
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "weeks": [
@@ -224,43 +240,47 @@
     },
     "anthropics/formal-math": {
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ],
       "bestRank": 1,
       "lang": "Lean",
       "color": "#3d6ac9",
       "desc": "",
-      "stars": 2011
+      "stars": 2110
     },
     "p-e-w/heretic": {
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ],
       "bestRank": 2,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "stars": 45672
+      "stars": 45965
     },
     "VoltAgent/awesome-design-md": {
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ],
-      "bestRank": 3,
+      "bestRank": 2,
       "lang": null,
       "color": null,
       "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 134605
+      "stars": 135682
     },
     "zhouxiaoka/autoclip": {
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ],
       "bestRank": 5,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
-      "stars": 22325
+      "stars": 22612
     },
     "cathrynlavery/diagram-design": {
       "weeks": [
@@ -274,13 +294,24 @@
     },
     "stablyai/orca": {
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
+      ],
+      "bestRank": 6,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 159984
+    },
+    "thesysdev/openui": {
+      "weeks": [
+        "2026-W50"
       ],
       "bestRank": 7,
       "lang": "TypeScript",
       "color": "#3178c6",
-      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 158086
+      "desc": "The Open Standard for Generative UI",
+      "stars": 19126
     }
   }
 }
