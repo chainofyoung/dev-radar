@@ -2,8 +2,8 @@
   "week": "2026-W50",
   "start": "2026-12-07",
   "end": "2026-12-13",
-  "collectedOn": "2026-12-07",
-  "updatedAt": "2026-12-06T20:38:13.093Z",
+  "collectedOn": "2026-12-08",
+  "updatedAt": "2026-12-08T02:12:14.925Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -12,9 +12,9 @@
       "desc": "",
       "lang": "Lean",
       "color": "#3d6ac9",
-      "stars": 2110,
-      "forks": 270,
-      "gained": 864
+      "stars": 2238,
+      "forks": 284,
+      "gained": 1039
     },
     {
       "rank": 2,
@@ -22,139 +22,129 @@
       "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "lang": null,
       "color": null,
-      "stars": 135682,
-      "forks": 14893,
-      "gained": 4625
+      "stars": 136888,
+      "forks": 14983,
+      "gained": 6680
     },
     {
       "rank": 3,
-      "repo": "p-e-w/heretic",
-      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 45965,
-      "forks": 8912,
-      "gained": 2158
-    },
-    {
-      "rank": 4,
-      "repo": "mvanhorn/last30days-skill",
-      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 81402,
-      "forks": 7570,
-      "gained": 4425
-    },
-    {
-      "rank": 5,
-      "repo": "zhouxiaoka/autoclip",
-      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 22612,
-      "forks": 3126,
-      "gained": 4478
-    },
-    {
-      "rank": 6,
-      "repo": "stablyai/orca",
-      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 159984,
-      "forks": 10314,
-      "gained": 14537
-    },
-    {
-      "rank": 7,
       "repo": "thesysdev/openui",
       "desc": "The Open Standard for Generative UI",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 19126,
-      "forks": 1405,
-      "gained": 2111
+      "stars": 20682,
+      "forks": 1606,
+      "gained": 4419
     },
     {
-      "rank": 8,
-      "repo": "elementalsouls/Claude-BugHunter",
-      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "rank": 4,
+      "repo": "stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 163546,
+      "forks": 10504,
+      "gained": 15894
+    },
+    {
+      "rank": 5,
+      "repo": "p-e-w/heretic",
+      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 35842,
-      "forks": 3542,
-      "gained": 8163
+      "stars": 46289,
+      "forks": 9140,
+      "gained": 2245
     },
     {
-      "rank": 9,
+      "rank": 6,
       "repo": "kunkundi/crossdesk",
       "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "lang": "C++",
       "color": "#f34b7d",
-      "stars": 12044,
-      "forks": 1337,
-      "gained": 2930
+      "stars": 12433,
+      "forks": 1378,
+      "gained": 2738
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "repo": "zhouxiaoka/autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 23047,
+      "forks": 3068,
+      "gained": 3834
+    },
+    {
+      "rank": 8,
+      "repo": "mvanhorn/last30days-skill",
+      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 81972,
+      "forks": 7540,
+      "gained": 3959
+    },
+    {
+      "rank": 9,
       "repo": "cathrynlavery/diagram-design",
       "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "lang": "HTML",
       "color": "#e34c26",
-      "stars": 79861,
-      "forks": 5612,
-      "gained": 4816
+      "stars": 80401,
+      "forks": 5567,
+      "gained": 4403
+    },
+    {
+      "rank": 10,
+      "repo": "jesdga95/basalt",
+      "desc": "Local inference engine optimized for NVIDIA Blackwell",
+      "lang": "C++",
+      "color": "#f34b7d",
+      "stars": 4059,
+      "forks": 785,
+      "gained": 1296
     },
     {
       "rank": 11,
-      "repo": "obra/superpowers",
-      "desc": "An agentic skills framework & software development methodology that works.",
-      "lang": "Shell",
-      "color": "#89e051",
-      "stars": 333823,
-      "forks": 29938,
-      "gained": 5922
+      "repo": "elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 36379,
+      "forks": 3489,
+      "gained": 6959
     },
     {
       "rank": 12,
-      "repo": "yc-software/qm",
-      "desc": "Multiplayer agent harness for teams",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 16414,
-      "forks": 2035,
-      "gained": 530
-    },
-    {
-      "rank": 13,
       "repo": "cursor/plugins",
       "desc": "Cursor plugin specification and official plugins",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 22086,
-      "forks": 2776,
-      "gained": 1728
+      "stars": 22323,
+      "forks": 2728,
+      "gained": 1750
     },
     {
-      "rank": 14,
-      "repo": "bitcoin/bitcoin",
-      "desc": "Bitcoin Core integration/staging tree",
-      "lang": "C++",
-      "color": "#f34b7d",
-      "stars": 91619,
-      "forks": 39706,
-      "gained": 496
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "repo": "google-labs-code/stitch-skills",
       "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 16948,
-      "forks": 1940,
-      "gained": 2930
+      "stars": 17211,
+      "forks": 1866,
+      "gained": 2534
+    },
+    {
+      "rank": 14,
+      "repo": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "color": "#89e051",
+      "stars": 334497,
+      "forks": 29941,
+      "gained": 5405
     }
   ]
 }
