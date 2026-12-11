@@ -2,8 +2,8 @@
   "week": "2026-W50",
   "start": "2026-12-07",
   "end": "2026-12-13",
-  "collectedOn": "2026-12-10",
-  "updatedAt": "2026-12-10T03:14:14.378Z",
+  "collectedOn": "2026-12-11",
+  "updatedAt": "2026-12-11T05:56:04.990Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -12,49 +12,49 @@
       "desc": "The Open Standard for Generative UI",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 22125,
-      "forks": 1730,
-      "gained": 6157
+      "stars": 22519,
+      "forks": 1750,
+      "gained": 5893
     },
     {
       "rank": 2,
-      "repo": "VoltAgent/awesome-design-md",
-      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "lang": null,
-      "color": null,
-      "stars": 138230,
-      "forks": 15083,
-      "gained": 7360
-    },
-    {
-      "rank": 3,
       "repo": "magnitudedev/magnitude",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "lang": "Rust",
       "color": "#dea584",
-      "stars": 15016,
-      "forks": 1262,
-      "gained": 4609
+      "stars": 16786,
+      "forks": 1429,
+      "gained": 6347
     },
     {
-      "rank": 4,
+      "rank": 3,
       "repo": "jesdga95/basalt",
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
       "lang": "C++",
       "color": "#f34b7d",
-      "stars": 5176,
-      "forks": 991,
-      "gained": 2308
+      "stars": 5764,
+      "forks": 1059,
+      "gained": 2859
     },
     {
-      "rank": 5,
+      "rank": 4,
       "repo": "andrewyng/openworker",
       "desc": "",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 22602,
-      "forks": 3327,
-      "gained": 2660
+      "stars": 22958,
+      "forks": 3383,
+      "gained": 2909
+    },
+    {
+      "rank": 5,
+      "repo": "VoltAgent/awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "lang": null,
+      "color": null,
+      "stars": 138824,
+      "forks": 15128,
+      "gained": 6790
     },
     {
       "rank": 6,
@@ -62,39 +62,39 @@
       "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "lang": "C++",
       "color": "#f34b7d",
-      "stars": 58979,
-      "forks": 6820,
-      "gained": 8593
+      "stars": 60017,
+      "forks": 6930,
+      "gained": 9398
     },
     {
       "rank": 7,
-      "repo": "stablyai/orca",
-      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 169897,
-      "forks": 10913,
-      "gained": 17969
-    },
-    {
-      "rank": 8,
-      "repo": "jundot/omlx",
-      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 25294,
-      "forks": 2619,
-      "gained": 1097
-    },
-    {
-      "rank": 9,
       "repo": "bitcoin/bitcoin",
       "desc": "Bitcoin Core integration/staging tree",
       "lang": "C++",
       "color": "#f34b7d",
-      "stars": 92279,
-      "forks": 39869,
-      "gained": 1541
+      "stars": 92331,
+      "forks": 39881,
+      "gained": 1566
+    },
+    {
+      "rank": 8,
+      "repo": "stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 173676,
+      "forks": 11164,
+      "gained": 18651
+    },
+    {
+      "rank": 9,
+      "repo": "jundot/omlx",
+      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 25405,
+      "forks": 2633,
+      "gained": 1179
     },
     {
       "rank": 10,
@@ -102,29 +102,29 @@
       "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 33538,
-      "forks": 2923,
-      "gained": 2562
+      "stars": 33690,
+      "forks": 2930,
+      "gained": 2610
     },
     {
       "rank": 11,
-      "repo": "anthropics/formal-math",
-      "desc": "",
-      "lang": "Lean",
-      "color": "#3d6ac9",
-      "stars": 2388,
-      "forks": 292,
-      "gained": 750
+      "repo": "laravel/rust",
+      "desc": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 3155,
+      "forks": 167,
+      "gained": 945
     },
     {
       "rank": 12,
-      "repo": "cursor/plugins",
-      "desc": "Cursor plugin specification and official plugins",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 22802,
-      "forks": 2682,
-      "gained": 1758
+      "repo": "laravel/rust-framework",
+      "desc": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 1255,
+      "forks": 275,
+      "gained": 349
     },
     {
       "rank": 13,
@@ -132,59 +132,69 @@
       "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 4126,
-      "forks": 7759,
-      "gained": 1118
+      "stars": 4332,
+      "forks": 7853,
+      "gained": 1372
     },
     {
       "rank": 14,
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 10726,
+      "forks": 1973,
+      "gained": 3337
+    },
+    {
+      "rank": 15,
+      "repo": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 23153,
+      "forks": 2727,
+      "gained": 1756
+    },
+    {
+      "rank": 16,
+      "repo": "unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 83219,
+      "forks": 8003,
+      "gained": 2496
+    },
+    {
+      "rank": 17,
       "repo": "tt-a1i/archify",
       "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "lang": "JavaScript",
       "color": "#f1e05a",
-      "stars": 106971,
-      "forks": 7404,
-      "gained": 4378
+      "stars": 107574,
+      "forks": 7446,
+      "gained": 4584
     },
     {
-      "rank": 15,
-      "repo": "mvanhorn/last30days-skill",
-      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 82879,
-      "forks": 7525,
-      "gained": 3451
-    },
-    {
-      "rank": 16,
+      "rank": 18,
       "repo": "figma/mcp-server-guide",
       "desc": "A guide on how to use the Figma MCP server",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 2530,
-      "forks": 299,
-      "gained": 268
+      "stars": 2579,
+      "forks": 300,
+      "gained": 304
     },
     {
-      "rank": 17,
-      "repo": "Asymptote-Labs/agent-beacon",
-      "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-      "lang": "Go",
-      "color": "#00ADD8",
-      "stars": 4361,
-      "forks": 396,
-      "gained": 654
-    },
-    {
-      "rank": 18,
-      "repo": "kunkundi/crossdesk",
-      "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "lang": "C++",
-      "color": "#f34b7d",
-      "stars": 13130,
-      "forks": 1438,
-      "gained": 2241
+      "rank": 19,
+      "repo": "langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 22186,
+      "forks": 2104,
+      "gained": 1916
     }
   ]
 }

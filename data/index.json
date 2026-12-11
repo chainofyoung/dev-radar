@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-10T03:14:14.378Z",
+  "updatedAt": "2026-12-11T05:56:04.990Z",
   "topN": 7,
   "weeks": [
     {
@@ -67,15 +67,15 @@
       "id": "2026-W50",
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "updatedAt": "2026-12-10T03:14:14.378Z",
+      "updatedAt": "2026-12-11T05:56:04.990Z",
       "top": [
         "thesysdev/openui",
-        "VoltAgent/awesome-design-md",
         "magnitudedev/magnitude",
         "jesdga95/basalt",
         "andrewyng/openworker",
+        "VoltAgent/awesome-design-md",
         "Niko1221/Strata",
-        "stablyai/orca"
+        "bitcoin/bitcoin"
       ]
     }
   ],
@@ -262,11 +262,11 @@
         "2026-W49",
         "2026-W50"
       ],
-      "bestRank": 2,
+      "bestRank": 3,
       "lang": null,
       "color": null,
       "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 138230
+      "stars": 138824
     },
     "zhouxiaoka/autoclip": {
       "weeks": [
@@ -290,14 +290,13 @@
     },
     "stablyai/orca": {
       "weeks": [
-        "2026-W49",
-        "2026-W50"
+        "2026-W49"
       ],
       "bestRank": 7,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 169897
+      "stars": 158086
     },
     "thesysdev/openui": {
       "weeks": [
@@ -307,37 +306,37 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "The Open Standard for Generative UI",
-      "stars": 22125
+      "stars": 22519
     },
     "magnitudedev/magnitude": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 3,
+      "bestRank": 2,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 15016
+      "stars": 16786
     },
     "jesdga95/basalt": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 4,
+      "bestRank": 3,
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": 5176
+      "stars": 5764
     },
     "andrewyng/openworker": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 5,
+      "bestRank": 4,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "",
-      "stars": 22602
+      "stars": 22958
     },
     "Niko1221/Strata": {
       "weeks": [
@@ -347,7 +346,17 @@
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 58979
+      "stars": 60017
+    },
+    "bitcoin/bitcoin": {
+      "weeks": [
+        "2026-W50"
+      ],
+      "bestRank": 7,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "desc": "Bitcoin Core integration/staging tree",
+      "stars": 92331
     }
   }
 }
