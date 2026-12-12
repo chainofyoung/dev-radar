@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-11T05:56:04.990Z",
+  "updatedAt": "2026-12-12T05:55:35.797Z",
   "topN": 7,
   "weeks": [
     {
@@ -67,15 +67,15 @@
       "id": "2026-W50",
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "updatedAt": "2026-12-11T05:56:04.990Z",
+      "updatedAt": "2026-12-12T05:55:35.797Z",
       "top": [
-        "thesysdev/openui",
         "magnitudedev/magnitude",
         "jesdga95/basalt",
+        "thesysdev/openui",
+        "Niko1221/Strata",
         "andrewyng/openworker",
         "VoltAgent/awesome-design-md",
-        "Niko1221/Strata",
-        "bitcoin/bitcoin"
+        "BitterSecurity/Decepticon"
       ]
     }
   ],
@@ -266,7 +266,7 @@
       "lang": null,
       "color": null,
       "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 138824
+      "stars": 139291
     },
     "zhouxiaoka/autoclip": {
       "weeks": [
@@ -298,65 +298,65 @@
       "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "stars": 158086
     },
-    "thesysdev/openui": {
-      "weeks": [
-        "2026-W50"
-      ],
-      "bestRank": 1,
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "desc": "The Open Standard for Generative UI",
-      "stars": 22519
-    },
     "magnitudedev/magnitude": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 2,
+      "bestRank": 1,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 16786
+      "stars": 17751
     },
     "jesdga95/basalt": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 3,
+      "bestRank": 2,
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": 5764
+      "stars": 6190
     },
-    "andrewyng/openworker": {
+    "thesysdev/openui": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 4,
-      "lang": "Python",
-      "color": "#3572A5",
-      "desc": "",
-      "stars": 22958
+      "bestRank": 3,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "The Open Standard for Generative UI",
+      "stars": 22851
     },
     "Niko1221/Strata": {
       "weeks": [
         "2026-W50"
       ],
-      "bestRank": 6,
+      "bestRank": 4,
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 60017
+      "stars": 60870
     },
-    "bitcoin/bitcoin": {
+    "andrewyng/openworker": {
+      "weeks": [
+        "2026-W50"
+      ],
+      "bestRank": 5,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "",
+      "stars": 23233
+    },
+    "BitterSecurity/Decepticon": {
       "weeks": [
         "2026-W50"
       ],
       "bestRank": 7,
-      "lang": "C++",
-      "color": "#f34b7d",
-      "desc": "Bitcoin Core integration/staging tree",
-      "stars": 92331
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "stars": 11090
     }
   }
 }
