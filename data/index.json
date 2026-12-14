@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-13T04:35:07.574Z",
+  "updatedAt": "2026-12-14T03:49:33.497Z",
   "topN": 7,
   "weeks": [
     {
@@ -76,6 +76,21 @@
         "thesysdev/openui",
         "Niko1221/Strata",
         "andrewyng/openworker"
+      ]
+    },
+    {
+      "id": "2026-W51",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "updatedAt": "2026-12-14T03:49:33.497Z",
+      "top": [
+        "magnitudedev/magnitude",
+        "RinDig/icm-architect",
+        "langbot-app/LangBot",
+        "mksglu/context-mode",
+        "jesdga95/basalt",
+        "BitterSecurity/Decepticon",
+        "thesysdev/openui"
       ]
     }
   ],
@@ -299,53 +314,58 @@
     },
     "magnitudedev/magnitude": {
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
       "bestRank": 1,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 18495
+      "stars": 19112
     },
     "jesdga95/basalt": {
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
       "bestRank": 2,
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": 6499
+      "stars": 6844
     },
     "BitterSecurity/Decepticon": {
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
       "bestRank": 3,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 11314
+      "stars": 12153
     },
     "langbot-app/LangBot": {
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
-      "bestRank": 4,
+      "bestRank": 3,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated",
-      "stars": 24028
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
+      "stars": 24502
     },
     "thesysdev/openui": {
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
       "bestRank": 5,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "The Open Standard for Generative UI",
-      "stars": 23177
+      "stars": 23441
     },
     "Niko1221/Strata": {
       "weeks": [
@@ -366,6 +386,26 @@
       "color": "#3572A5",
       "desc": "",
       "stars": 23354
+    },
+    "RinDig/icm-architect": {
+      "weeks": [
+        "2026-W51"
+      ],
+      "bestRank": 2,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 12055
+    },
+    "mksglu/context-mode": {
+      "weeks": [
+        "2026-W51"
+      ],
+      "bestRank": 4,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "stars": 39297
     }
   }
 }
