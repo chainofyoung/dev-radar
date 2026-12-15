@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-14T03:49:33.497Z",
+  "updatedAt": "2026-12-15T10:08:11.061Z",
   "topN": 7,
   "weeks": [
     {
@@ -82,15 +82,15 @@
       "id": "2026-W51",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "updatedAt": "2026-12-14T03:49:33.497Z",
+      "updatedAt": "2026-12-15T10:08:11.061Z",
       "top": [
         "magnitudedev/magnitude",
-        "RinDig/icm-architect",
-        "langbot-app/LangBot",
         "mksglu/context-mode",
-        "jesdga95/basalt",
+        "langbot-app/LangBot",
+        "RinDig/icm-architect",
         "BitterSecurity/Decepticon",
-        "thesysdev/openui"
+        "jesdga95/basalt",
+        "koala73/worldmonitor"
       ]
     }
   ],
@@ -321,7 +321,7 @@
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 19112
+      "stars": 20024
     },
     "jesdga95/basalt": {
       "weeks": [
@@ -332,7 +332,7 @@
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": 6844
+      "stars": 7230
     },
     "BitterSecurity/Decepticon": {
       "weeks": [
@@ -343,7 +343,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 12153
+      "stars": 14472
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -354,18 +354,17 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
-      "stars": 24502
+      "stars": 24919
     },
     "thesysdev/openui": {
       "weeks": [
-        "2026-W50",
-        "2026-W51"
+        "2026-W50"
       ],
       "bestRank": 5,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "The Open Standard for Generative UI",
-      "stars": 23441
+      "stars": 23177
     },
     "Niko1221/Strata": {
       "weeks": [
@@ -387,25 +386,35 @@
       "desc": "",
       "stars": 23354
     },
-    "RinDig/icm-architect": {
-      "weeks": [
-        "2026-W51"
-      ],
-      "bestRank": 2,
-      "lang": "Python",
-      "color": "#3572A5",
-      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "stars": 12055
-    },
     "mksglu/context-mode": {
       "weeks": [
         "2026-W51"
       ],
-      "bestRank": 4,
+      "bestRank": 2,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-      "stars": 39297
+      "stars": 40742
+    },
+    "RinDig/icm-architect": {
+      "weeks": [
+        "2026-W51"
+      ],
+      "bestRank": 4,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 12544
+    },
+    "koala73/worldmonitor": {
+      "weeks": [
+        "2026-W51"
+      ],
+      "bestRank": 7,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 94875
     }
   }
 }
