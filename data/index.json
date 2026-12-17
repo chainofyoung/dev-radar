@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-16T21:10:12.272Z",
+  "updatedAt": "2026-12-17T17:56:42.492Z",
   "topN": 7,
   "weeks": [
     {
@@ -82,15 +82,15 @@
       "id": "2026-W51",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "updatedAt": "2026-12-16T21:10:12.272Z",
+      "updatedAt": "2026-12-17T17:56:42.492Z",
       "top": [
-        "mksglu/context-mode",
         "BitterSecurity/Decepticon",
         "twobirdsfly/Hentai-Park",
+        "mksglu/context-mode",
         "langbot-app/LangBot",
-        "MiniMax-AI/minimax-code",
         "magnitudedev/magnitude",
-        "koala73/worldmonitor"
+        "koala73/worldmonitor",
+        "openai/plugins"
       ]
     }
   ],
@@ -321,7 +321,7 @@
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 21110
+      "stars": 21641
     },
     "jesdga95/basalt": {
       "weeks": [
@@ -338,11 +338,11 @@
         "2026-W50",
         "2026-W51"
       ],
-      "bestRank": 2,
+      "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 17723
+      "stars": 18891
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -353,7 +353,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
-      "stars": 25281
+      "stars": 25549
     },
     "thesysdev/openui": {
       "weeks": [
@@ -385,45 +385,45 @@
       "desc": "",
       "stars": 23354
     },
-    "mksglu/context-mode": {
-      "weeks": [
-        "2026-W51"
-      ],
-      "bestRank": 1,
-      "lang": "JavaScript",
-      "color": "#f1e05a",
-      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-      "stars": 41722
-    },
     "twobirdsfly/Hentai-Park": {
       "weeks": [
         "2026-W51"
       ],
-      "bestRank": 3,
+      "bestRank": 2,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "stars": 18547
+      "stars": 19189
     },
-    "MiniMax-AI/minimax-code": {
+    "mksglu/context-mode": {
       "weeks": [
         "2026-W51"
       ],
-      "bestRank": 5,
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "stars": 3678
+      "bestRank": 3,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "stars": 42069
     },
     "koala73/worldmonitor": {
       "weeks": [
         "2026-W51"
       ],
-      "bestRank": 7,
+      "bestRank": 6,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 95195
+      "stars": 95367
+    },
+    "openai/plugins": {
+      "weeks": [
+        "2026-W51"
+      ],
+      "bestRank": 7,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "desc": "OpenAI Plugins",
+      "stars": 11014
     }
   }
 }
