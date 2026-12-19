@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-18T17:44:26.190Z",
+  "updatedAt": "2026-12-19T17:09:39.721Z",
   "topN": 7,
   "weeks": [
     {
@@ -82,15 +82,15 @@
       "id": "2026-W51",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "updatedAt": "2026-12-18T17:44:26.190Z",
+      "updatedAt": "2026-12-19T17:09:39.721Z",
       "top": [
         "BitterSecurity/Decepticon",
         "twobirdsfly/Hentai-Park",
-        "mksglu/context-mode",
         "openai/plugins",
-        "langbot-app/LangBot",
+        "mksglu/context-mode",
+        "shanraisshan/claude-code-best-practice",
         "Ray-lea/Argus",
-        "zed-industries/gpui"
+        "langbot-app/LangBot"
       ]
     }
   ],
@@ -341,7 +341,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 19827
+      "stars": 20407
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -352,7 +352,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
-      "stars": 25794
+      "stars": 26035
     },
     "thesysdev/openui": {
       "weeks": [
@@ -392,27 +392,37 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "stars": 19822
+      "stars": 20361
     },
-    "mksglu/context-mode": {
+    "openai/plugins": {
       "weeks": [
         "2026-W51"
       ],
       "bestRank": 3,
       "lang": "JavaScript",
       "color": "#f1e05a",
-      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-      "stars": 42435
+      "desc": "OpenAI Plugins",
+      "stars": 12234
     },
-    "openai/plugins": {
+    "mksglu/context-mode": {
       "weeks": [
         "2026-W51"
       ],
       "bestRank": 4,
       "lang": "JavaScript",
       "color": "#f1e05a",
-      "desc": "OpenAI Plugins",
-      "stars": 11894
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "stars": 42781
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "weeks": [
+        "2026-W51"
+      ],
+      "bestRank": 5,
+      "lang": "HTML",
+      "color": "#e34c26",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 74004
     },
     "Ray-lea/Argus": {
       "weeks": [
@@ -422,17 +432,7 @@
       "lang": "Rust",
       "color": "#dea584",
       "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "stars": 25872
-    },
-    "zed-industries/gpui": {
-      "weeks": [
-        "2026-W51"
-      ],
-      "bestRank": 7,
-      "lang": "Rust",
-      "color": "#dea584",
-      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "stars": 7724
+      "stars": 27313
     }
   }
 }
