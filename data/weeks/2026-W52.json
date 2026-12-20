@@ -1,0 +1,160 @@
+{
+  "week": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "collectedOn": "2026-12-21",
+  "updatedAt": "2026-12-20T17:22:42.329Z",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 20928,
+      "forks": 3514,
+      "gained": 9188
+    },
+    {
+      "rank": 2,
+      "repo": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 12404,
+      "forks": 1456,
+      "gained": 3634
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 74332,
+      "forks": 7202,
+      "gained": 4166
+    },
+    {
+      "rank": 4,
+      "repo": "twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 20787,
+      "forks": 2102,
+      "gained": 11441
+    },
+    {
+      "rank": 5,
+      "repo": "Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 28855,
+      "forks": 959,
+      "gained": 11610
+    },
+    {
+      "rank": 6,
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 6425,
+      "forks": 424,
+      "gained": 3162
+    },
+    {
+      "rank": 7,
+      "repo": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 43131,
+      "forks": 2839,
+      "gained": 5515
+    },
+    {
+      "rank": 8,
+      "repo": "abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "lang": "Go",
+      "color": "#00ADD8",
+      "stars": 5544,
+      "forks": 518,
+      "gained": 1794
+    },
+    {
+      "rank": 9,
+      "repo": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 7402,
+      "forks": 735,
+      "gained": 1508
+    },
+    {
+      "rank": 10,
+      "repo": "magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 23256,
+      "forks": 1955,
+      "gained": 4755
+    },
+    {
+      "rank": 11,
+      "repo": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 274794,
+      "forks": 62799,
+      "gained": 3944
+    },
+    {
+      "rank": 12,
+      "repo": "langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 26264,
+      "forks": 2453,
+      "gained": 2531
+    },
+    {
+      "rank": 13,
+      "repo": "shiyu-coder/Kronos",
+      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 50372,
+      "forks": 8267,
+      "gained": 1443
+    },
+    {
+      "rank": 14,
+      "repo": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "color": "#89e051",
+      "stars": 353663,
+      "forks": 29974,
+      "gained": 7742
+    },
+    {
+      "rank": 15,
+      "repo": "stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 198467,
+      "forks": 12844,
+      "gained": 19157
+    }
+  ]
+}

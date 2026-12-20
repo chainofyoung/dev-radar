@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-19T17:09:39.721Z",
+  "updatedAt": "2026-12-20T17:22:42.329Z",
   "topN": 7,
   "weeks": [
     {
@@ -91,6 +91,21 @@
         "shanraisshan/claude-code-best-practice",
         "Ray-lea/Argus",
         "langbot-app/LangBot"
+      ]
+    },
+    {
+      "id": "2026-W52",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "updatedAt": "2026-12-20T17:22:42.329Z",
+      "top": [
+        "BitterSecurity/Decepticon",
+        "openai/plugins",
+        "shanraisshan/claude-code-best-practice",
+        "twobirdsfly/Hentai-Park",
+        "Ray-lea/Argus",
+        "Leonxlnx/cinetic",
+        "mksglu/context-mode"
       ]
     }
   ],
@@ -335,13 +350,14 @@
     "BitterSecurity/Decepticon": {
       "weeks": [
         "2026-W50",
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ],
       "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 20407
+      "stars": 20928
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -386,53 +402,68 @@
     },
     "twobirdsfly/Hentai-Park": {
       "weeks": [
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ],
       "bestRank": 2,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "stars": 20361
+      "stars": 20787
     },
     "openai/plugins": {
       "weeks": [
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ],
-      "bestRank": 3,
+      "bestRank": 2,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "OpenAI Plugins",
-      "stars": 12234
+      "stars": 12404
     },
     "mksglu/context-mode": {
       "weeks": [
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ],
       "bestRank": 4,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-      "stars": 42781
+      "stars": 43131
     },
     "shanraisshan/claude-code-best-practice": {
       "weeks": [
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ],
-      "bestRank": 5,
+      "bestRank": 3,
       "lang": "HTML",
       "color": "#e34c26",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 74004
+      "stars": 74332
     },
     "Ray-lea/Argus": {
       "weeks": [
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ],
-      "bestRank": 6,
+      "bestRank": 5,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "stars": 27313
+      "stars": 28855
+    },
+    "Leonxlnx/cinetic": {
+      "weeks": [
+        "2026-W52"
+      ],
+      "bestRank": 6,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 6425
     }
   }
 }
