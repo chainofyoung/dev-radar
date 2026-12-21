@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-20T17:22:42.329Z",
+  "updatedAt": "2026-12-21T21:07:44.587Z",
   "topN": 7,
   "weeks": [
     {
@@ -97,15 +97,15 @@
       "id": "2026-W52",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "updatedAt": "2026-12-20T17:22:42.329Z",
+      "updatedAt": "2026-12-21T21:07:44.587Z",
       "top": [
         "BitterSecurity/Decepticon",
+        "Leonxlnx/cinetic",
         "openai/plugins",
         "shanraisshan/claude-code-best-practice",
         "twobirdsfly/Hentai-Park",
         "Ray-lea/Argus",
-        "Leonxlnx/cinetic",
-        "mksglu/context-mode"
+        "google-gemini/gemini-skills"
       ]
     }
   ],
@@ -357,7 +357,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 20928
+      "stars": 21756
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -409,61 +409,70 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "stars": 20787
+      "stars": 23536
     },
     "openai/plugins": {
       "weeks": [
         "2026-W51",
         "2026-W52"
       ],
-      "bestRank": 2,
+      "bestRank": 3,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "OpenAI Plugins",
-      "stars": 12404
+      "stars": 12606
     },
     "mksglu/context-mode": {
       "weeks": [
-        "2026-W51",
-        "2026-W52"
+        "2026-W51"
       ],
       "bestRank": 4,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-      "stars": 43131
+      "stars": 42781
     },
     "shanraisshan/claude-code-best-practice": {
       "weeks": [
         "2026-W51",
         "2026-W52"
       ],
-      "bestRank": 3,
+      "bestRank": 4,
       "lang": "HTML",
       "color": "#e34c26",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 74332
+      "stars": 74799
     },
     "Ray-lea/Argus": {
       "weeks": [
         "2026-W51",
         "2026-W52"
       ],
-      "bestRank": 5,
+      "bestRank": 6,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "stars": 28855
+      "stars": 30873
     },
     "Leonxlnx/cinetic": {
       "weeks": [
         "2026-W52"
       ],
-      "bestRank": 6,
+      "bestRank": 2,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 6425
+      "stars": 8634
+    },
+    "google-gemini/gemini-skills": {
+      "weeks": [
+        "2026-W52"
+      ],
+      "bestRank": 7,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 7594
     }
   }
 }
