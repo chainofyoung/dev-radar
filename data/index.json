@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-22T19:24:30.492Z",
+  "updatedAt": "2026-12-23T19:04:32.496Z",
   "topN": 7,
   "weeks": [
     {
@@ -97,7 +97,7 @@
       "id": "2026-W52",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "updatedAt": "2026-12-22T19:24:30.492Z",
+      "updatedAt": "2026-12-23T19:04:32.496Z",
       "top": [
         "Leonxlnx/cinetic",
         "openai/plugins",
@@ -357,7 +357,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 22509
+      "stars": 23073
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -419,7 +419,7 @@
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "OpenAI Plugins",
-      "stars": 12765
+      "stars": 12915
     },
     "mksglu/context-mode": {
       "weeks": [
@@ -440,7 +440,7 @@
       "lang": "HTML",
       "color": "#e34c26",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 75126
+      "stars": 75391
     },
     "Ray-lea/Argus": {
       "weeks": [
@@ -451,7 +451,7 @@
       "lang": "Rust",
       "color": "#dea584",
       "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "stars": 32703
+      "stars": 34392
     },
     "Leonxlnx/cinetic": {
       "weeks": [
@@ -461,7 +461,7 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 10236
+      "stars": 11394
     },
     "deepseek-ai/3FS": {
       "weeks": [
@@ -471,7 +471,7 @@
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 12055
+      "stars": 12487
     },
     "danieldaeschle/rusty-teams": {
       "weeks": [
@@ -481,7 +481,7 @@
       "lang": "Rust",
       "color": "#dea584",
       "desc": "A fast, native Microsoft Teams chat client.",
-      "stars": 3748
+      "stars": 3837
     }
   }
 }
