@@ -2,8 +2,8 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "collectedOn": "2026-12-24",
-  "updatedAt": "2026-12-23T19:04:32.496Z",
+  "collectedOn": "2026-12-25",
+  "updatedAt": "2026-12-24T18:50:57.786Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -12,149 +12,149 @@
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 11394,
-      "forks": 706,
-      "gained": 8028
+      "stars": 12223,
+      "forks": 763,
+      "gained": 9219
     },
     {
       "rank": 2,
-      "repo": "openai/plugins",
-      "desc": "OpenAI Plugins",
-      "lang": "JavaScript",
-      "color": "#f1e05a",
-      "stars": 12915,
-      "forks": 1505,
-      "gained": 3920
-    },
-    {
-      "rank": 3,
-      "repo": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "color": "#e34c26",
-      "stars": 75391,
-      "forks": 7297,
-      "gained": 5211
-    },
-    {
-      "rank": 4,
-      "repo": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 23073,
-      "forks": 3920,
-      "gained": 7614
-    },
-    {
-      "rank": 5,
       "repo": "deepseek-ai/3FS",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "lang": "C++",
       "color": "#f34b7d",
-      "stars": 12487,
-      "forks": 1311,
-      "gained": 1383
+      "stars": 12682,
+      "forks": 1329,
+      "gained": 1847
     },
     {
-      "rank": 6,
-      "repo": "danieldaeschle/rusty-teams",
-      "desc": "A fast, native Microsoft Teams chat client.",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 3837,
-      "forks": 418,
-      "gained": 2253
-    },
-    {
-      "rank": 7,
-      "repo": "Ray-lea/Argus",
-      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 34392,
-      "forks": 1121,
-      "gained": 11708
-    },
-    {
-      "rank": 8,
-      "repo": "google-gemini/gemini-skills",
-      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 7868,
-      "forks": 777,
-      "gained": 2379
-    },
-    {
-      "rank": 9,
-      "repo": "twobirdsfly/Hentai-Park",
-      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 24861,
-      "forks": 2413,
-      "gained": 7768
-    },
-    {
-      "rank": 10,
+      "rank": 3,
       "repo": "fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "lang": "Rust",
       "color": "#dea584",
-      "stars": 13723,
-      "forks": 1030,
-      "gained": 2823
+      "stars": 14057,
+      "forks": 1046,
+      "gained": 3416
     },
     {
-      "rank": 11,
-      "repo": "mattpocock/skills",
-      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "lang": "Shell",
-      "color": "#89e051",
-      "stars": 356104,
-      "forks": 30155,
-      "gained": 7707
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 75643,
+      "forks": 7320,
+      "gained": 4733
     },
     {
-      "rank": 12,
-      "repo": "commaai/openpilot",
-      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "rank": 5,
+      "repo": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 66639,
-      "forks": 11696,
-      "gained": 2160
+      "stars": 9714,
+      "forks": 920,
+      "gained": 2748
     },
     {
-      "rank": 13,
-      "repo": "horizon-rust/horizon",
-      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "rank": 6,
+      "repo": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 8027,
+      "forks": 793,
+      "gained": 2498
+    },
+    {
+      "rank": 7,
+      "repo": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 13053,
+      "forks": 1517,
+      "gained": 3459
+    },
+    {
+      "rank": 8,
+      "repo": "Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "lang": "Rust",
       "color": "#dea584",
-      "stars": 15936,
-      "forks": 2649,
-      "gained": 2217
+      "stars": 35961,
+      "forks": 1170,
+      "gained": 11651
     },
     {
-      "rank": 14,
-      "repo": "0x4m4/hexstrike-ai",
-      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 16530,
-      "forks": 3372,
-      "gained": 1867
-    },
-    {
-      "rank": 15,
+      "rank": 9,
       "repo": "HKUDS/Vibe-Trading",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 43051,
-      "forks": 6789,
-      "gained": 2103
+      "stars": 43362,
+      "forks": 6823,
+      "gained": 2785
+    },
+    {
+      "rank": 10,
+      "repo": "sickn33/agentic-awesome-skills",
+      "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 54884,
+      "forks": 7843,
+      "gained": 2983
+    },
+    {
+      "rank": 11,
+      "repo": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 16686,
+      "forks": 3389,
+      "gained": 2008
+    },
+    {
+      "rank": 12,
+      "repo": "anomalyco/rune",
+      "desc": "Rune: Native UI framework",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 14415,
+      "forks": 656,
+      "gained": 3396
+    },
+    {
+      "rank": 13,
+      "repo": "commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 66732,
+      "forks": 11704,
+      "gained": 1937
+    },
+    {
+      "rank": 14,
+      "repo": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 123860,
+      "forks": 8068,
+      "gained": 2189
+    },
+    {
+      "rank": 15,
+      "repo": "NVIDIA/garak",
+      "desc": "the LLM vulnerability scanner",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 12987,
+      "forks": 1919,
+      "gained": 2364
     }
   ]
 }
