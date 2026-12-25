@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-24T18:50:57.786Z",
+  "updatedAt": "2026-12-25T18:45:54.402Z",
   "topN": 7,
   "weeks": [
     {
@@ -97,15 +97,15 @@
       "id": "2026-W52",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "updatedAt": "2026-12-24T18:50:57.786Z",
+      "updatedAt": "2026-12-25T18:45:54.402Z",
       "top": [
         "Leonxlnx/cinetic",
         "deepseek-ai/3FS",
+        "kalil0321/reverse-api-engineer",
         "fastrepl/anarlog",
         "shanraisshan/claude-code-best-practice",
-        "kalil0321/reverse-api-engineer",
-        "google-gemini/gemini-skills",
-        "openai/plugins"
+        "NVIDIA/garak",
+        "HKUDS/Vibe-Trading"
       ]
     }
   ],
@@ -411,14 +411,13 @@
     },
     "openai/plugins": {
       "weeks": [
-        "2026-W51",
-        "2026-W52"
+        "2026-W51"
       ],
       "bestRank": 3,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "desc": "OpenAI Plugins",
-      "stars": 13053
+      "stars": 12234
     },
     "mksglu/context-mode": {
       "weeks": [
@@ -435,11 +434,11 @@
         "2026-W51",
         "2026-W52"
       ],
-      "bestRank": 4,
+      "bestRank": 5,
       "lang": "HTML",
       "color": "#e34c26",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 75643
+      "stars": 75851
     },
     "Ray-lea/Argus": {
       "weeks": [
@@ -459,7 +458,7 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 12223
+      "stars": 12781
     },
     "deepseek-ai/3FS": {
       "weeks": [
@@ -469,37 +468,47 @@
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 12682
-    },
-    "fastrepl/anarlog": {
-      "weeks": [
-        "2026-W52"
-      ],
-      "bestRank": 3,
-      "lang": "Rust",
-      "color": "#dea584",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 14057
+      "stars": 12788
     },
     "kalil0321/reverse-api-engineer": {
       "weeks": [
         "2026-W52"
       ],
-      "bestRank": 5,
+      "bestRank": 3,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 9714
+      "stars": 11229
     },
-    "google-gemini/gemini-skills": {
+    "fastrepl/anarlog": {
+      "weeks": [
+        "2026-W52"
+      ],
+      "bestRank": 4,
+      "lang": "Rust",
+      "color": "#dea584",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 14432
+    },
+    "NVIDIA/garak": {
       "weeks": [
         "2026-W52"
       ],
       "bestRank": 6,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 8027
+      "desc": "the LLM vulnerability scanner",
+      "stars": 13194
+    },
+    "HKUDS/Vibe-Trading": {
+      "weeks": [
+        "2026-W52"
+      ],
+      "bestRank": 7,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 43693
     }
   }
 }

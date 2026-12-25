@@ -2,8 +2,8 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "collectedOn": "2026-12-25",
-  "updatedAt": "2026-12-24T18:50:57.786Z",
+  "collectedOn": "2026-12-26",
+  "updatedAt": "2026-12-25T18:45:54.402Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -12,9 +12,9 @@
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 12223,
-      "forks": 763,
-      "gained": 9219
+      "stars": 12781,
+      "forks": 795,
+      "gained": 9476
     },
     {
       "rank": 2,
@@ -22,139 +22,139 @@
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "lang": "C++",
       "color": "#f34b7d",
-      "stars": 12682,
-      "forks": 1329,
-      "gained": 1847
+      "stars": 12788,
+      "forks": 1341,
+      "gained": 2094
     },
     {
       "rank": 3,
-      "repo": "fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 14057,
-      "forks": 1046,
-      "gained": 3416
-    },
-    {
-      "rank": 4,
-      "repo": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "color": "#e34c26",
-      "stars": 75643,
-      "forks": 7320,
-      "gained": 4733
-    },
-    {
-      "rank": 5,
       "repo": "kalil0321/reverse-api-engineer",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 9714,
-      "forks": 920,
-      "gained": 2748
+      "stars": 11229,
+      "forks": 1048,
+      "gained": 3416
+    },
+    {
+      "rank": 4,
+      "repo": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 14432,
+      "forks": 1060,
+      "gained": 3757
+    },
+    {
+      "rank": 5,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 75851,
+      "forks": 7334,
+      "gained": 3798
     },
     {
       "rank": 6,
-      "repo": "google-gemini/gemini-skills",
-      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 8027,
-      "forks": 793,
-      "gained": 2498
-    },
-    {
-      "rank": 7,
-      "repo": "openai/plugins",
-      "desc": "OpenAI Plugins",
-      "lang": "JavaScript",
-      "color": "#f1e05a",
-      "stars": 13053,
-      "forks": 1517,
-      "gained": 3459
-    },
-    {
-      "rank": 8,
-      "repo": "Ray-lea/Argus",
-      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 35961,
-      "forks": 1170,
-      "gained": 11651
-    },
-    {
-      "rank": 9,
-      "repo": "HKUDS/Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 43362,
-      "forks": 6823,
-      "gained": 2785
-    },
-    {
-      "rank": 10,
-      "repo": "sickn33/agentic-awesome-skills",
-      "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 54884,
-      "forks": 7843,
-      "gained": 2983
-    },
-    {
-      "rank": 11,
-      "repo": "0x4m4/hexstrike-ai",
-      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 16686,
-      "forks": 3389,
-      "gained": 2008
-    },
-    {
-      "rank": 12,
-      "repo": "anomalyco/rune",
-      "desc": "Rune: Native UI framework",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 14415,
-      "forks": 656,
-      "gained": 3396
-    },
-    {
-      "rank": 13,
-      "repo": "commaai/openpilot",
-      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 66732,
-      "forks": 11704,
-      "gained": 1937
-    },
-    {
-      "rank": 14,
-      "repo": "immich-app/immich",
-      "desc": "High performance self-hosted photo and video management solution.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 123860,
-      "forks": 8068,
-      "gained": 2189
-    },
-    {
-      "rank": 15,
       "repo": "NVIDIA/garak",
       "desc": "the LLM vulnerability scanner",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 12987,
-      "forks": 1919,
-      "gained": 2364
+      "stars": 13194,
+      "forks": 1941,
+      "gained": 2487
+    },
+    {
+      "rank": 7,
+      "repo": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 43693,
+      "forks": 6863,
+      "gained": 3183
+    },
+    {
+      "rank": 8,
+      "repo": "sickn33/agentic-awesome-skills",
+      "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 55045,
+      "forks": 7876,
+      "gained": 3231
+    },
+    {
+      "rank": 9,
+      "repo": "Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 37164,
+      "forks": 1210,
+      "gained": 11887
+    },
+    {
+      "rank": 10,
+      "repo": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 124049,
+      "forks": 8088,
+      "gained": 2210
+    },
+    {
+      "rank": 11,
+      "repo": "anomalyco/rune",
+      "desc": "Rune: Native UI framework",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 14627,
+      "forks": 675,
+      "gained": 3444
+    },
+    {
+      "rank": 12,
+      "repo": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 8183,
+      "forks": 807,
+      "gained": 2406
+    },
+    {
+      "rank": 13,
+      "repo": "1jehuang/jcode",
+      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 24074,
+      "forks": 2807,
+      "gained": 1402
+    },
+    {
+      "rank": 14,
+      "repo": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 16831,
+      "forks": 3411,
+      "gained": 2115
+    },
+    {
+      "rank": 15,
+      "repo": "Jakubantalik/transitions.dev",
+      "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 8014,
+      "forks": 374,
+      "gained": 1036
     }
   ]
 }
