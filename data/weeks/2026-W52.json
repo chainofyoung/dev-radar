@@ -2,29 +2,29 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "collectedOn": "2026-12-26",
-  "updatedAt": "2026-12-25T18:45:54.402Z",
+  "collectedOn": "2026-12-27",
+  "updatedAt": "2026-12-26T17:42:39.489Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
       "rank": 1,
+      "repo": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 10108,
+      "forks": 933,
+      "gained": 7767
+    },
+    {
+      "rank": 2,
       "repo": "Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 12781,
-      "forks": 795,
-      "gained": 9476
-    },
-    {
-      "rank": 2,
-      "repo": "deepseek-ai/3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "lang": "C++",
-      "color": "#f34b7d",
-      "stars": 12788,
-      "forks": 1341,
-      "gained": 2094
+      "stars": 13544,
+      "forks": 844,
+      "gained": 9306
     },
     {
       "rank": 3,
@@ -32,29 +32,29 @@
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 11229,
-      "forks": 1048,
-      "gained": 3416
+      "stars": 12518,
+      "forks": 1155,
+      "gained": 4978
     },
     {
       "rank": 4,
+      "repo": "deepseek-ai/3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "lang": "C++",
+      "color": "#f34b7d",
+      "stars": 12869,
+      "forks": 1347,
+      "gained": 2137
+    },
+    {
+      "rank": 5,
       "repo": "fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "lang": "Rust",
       "color": "#dea584",
-      "stars": 14432,
-      "forks": 1060,
-      "gained": 3757
-    },
-    {
-      "rank": 5,
-      "repo": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "color": "#e34c26",
-      "stars": 75851,
-      "forks": 7334,
-      "gained": 3798
+      "stars": 14632,
+      "forks": 1074,
+      "gained": 4169
     },
     {
       "rank": 6,
@@ -62,9 +62,9 @@
       "desc": "the LLM vulnerability scanner",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 13194,
-      "forks": 1941,
-      "gained": 2487
+      "stars": 13324,
+      "forks": 1954,
+      "gained": 2675
     },
     {
       "rank": 7,
@@ -72,29 +72,29 @@
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 43693,
-      "forks": 6863,
-      "gained": 3183
+      "stars": 43889,
+      "forks": 6894,
+      "gained": 3482
     },
     {
       "rank": 8,
       "repo": "sickn33/agentic-awesome-skills",
-      "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 55045,
-      "forks": 7876,
-      "gained": 3231
+      "stars": 55181,
+      "forks": 7902,
+      "gained": 3351
     },
     {
       "rank": 9,
-      "repo": "Ray-lea/Argus",
-      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 37164,
-      "forks": 1210,
-      "gained": 11887
+      "repo": "Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 19281,
+      "forks": 2682,
+      "gained": 2685
     },
     {
       "rank": 10,
@@ -102,49 +102,49 @@
       "desc": "High performance self-hosted photo and video management solution.",
       "lang": "TypeScript",
       "color": "#3178c6",
-      "stars": 124049,
-      "forks": 8088,
-      "gained": 2210
+      "stars": 124238,
+      "forks": 8104,
+      "gained": 2295
     },
     {
       "rank": 11,
-      "repo": "anomalyco/rune",
-      "desc": "Rune: Native UI framework",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 14627,
-      "forks": 675,
-      "gained": 3444
+      "repo": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 76085,
+      "forks": 7349,
+      "gained": 2788
     },
     {
       "rank": 12,
-      "repo": "google-gemini/gemini-skills",
-      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 8183,
-      "forks": 807,
-      "gained": 2406
+      "repo": "Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 38446,
+      "forks": 1250,
+      "gained": 11506
     },
     {
       "rank": 13,
-      "repo": "1jehuang/jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 24074,
-      "forks": 2807,
-      "gained": 1402
+      "repo": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 102411,
+      "forks": 14880,
+      "gained": 2749
     },
     {
       "rank": 14,
-      "repo": "0x4m4/hexstrike-ai",
-      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "repo": "mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 16831,
-      "forks": 3411,
-      "gained": 2115
+      "stars": 30497,
+      "forks": 6859,
+      "gained": 934
     },
     {
       "rank": 15,
@@ -152,9 +152,9 @@
       "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "lang": "HTML",
       "color": "#e34c26",
-      "stars": 8014,
-      "forks": 374,
-      "gained": 1036
+      "stars": 8142,
+      "forks": 379,
+      "gained": 1047
     }
   ]
 }

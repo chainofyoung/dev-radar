@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-25T18:45:54.402Z",
+  "updatedAt": "2026-12-26T17:42:39.489Z",
   "topN": 7,
   "weeks": [
     {
@@ -97,13 +97,13 @@
       "id": "2026-W52",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "updatedAt": "2026-12-25T18:45:54.402Z",
+      "updatedAt": "2026-12-26T17:42:39.489Z",
       "top": [
+        "google/GNM",
         "Leonxlnx/cinetic",
-        "deepseek-ai/3FS",
         "kalil0321/reverse-api-engineer",
+        "deepseek-ai/3FS",
         "fastrepl/anarlog",
-        "shanraisshan/claude-code-best-practice",
         "NVIDIA/garak",
         "HKUDS/Vibe-Trading"
       ]
@@ -431,14 +431,13 @@
     },
     "shanraisshan/claude-code-best-practice": {
       "weeks": [
-        "2026-W51",
-        "2026-W52"
+        "2026-W51"
       ],
       "bestRank": 5,
       "lang": "HTML",
       "color": "#e34c26",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 75851
+      "stars": 74004
     },
     "Ray-lea/Argus": {
       "weeks": [
@@ -450,25 +449,25 @@
       "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "stars": 27313
     },
-    "Leonxlnx/cinetic": {
+    "google/GNM": {
       "weeks": [
         "2026-W52"
       ],
       "bestRank": 1,
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 12781
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 10108
     },
-    "deepseek-ai/3FS": {
+    "Leonxlnx/cinetic": {
       "weeks": [
         "2026-W52"
       ],
       "bestRank": 2,
-      "lang": "C++",
-      "color": "#f34b7d",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 12788
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 13544
     },
     "kalil0321/reverse-api-engineer": {
       "weeks": [
@@ -478,17 +477,27 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 11229
+      "stars": 12518
+    },
+    "deepseek-ai/3FS": {
+      "weeks": [
+        "2026-W52"
+      ],
+      "bestRank": 4,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12869
     },
     "fastrepl/anarlog": {
       "weeks": [
         "2026-W52"
       ],
-      "bestRank": 4,
+      "bestRank": 5,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 14432
+      "stars": 14632
     },
     "NVIDIA/garak": {
       "weeks": [
@@ -498,7 +507,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "the LLM vulnerability scanner",
-      "stars": 13194
+      "stars": 13324
     },
     "HKUDS/Vibe-Trading": {
       "weeks": [
@@ -508,7 +517,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 43693
+      "stars": 43889
     }
   }
 }
