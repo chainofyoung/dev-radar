@@ -1,0 +1,160 @@
+{
+  "week": "2026-W53",
+  "start": "2026-12-28",
+  "end": "2027-01-03",
+  "collectedOn": "2026-12-28",
+  "updatedAt": "2026-12-27T18:06:33.738Z",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 10475,
+      "forks": 971,
+      "gained": 7764
+    },
+    {
+      "rank": 2,
+      "repo": "openhackai/OpenHack",
+      "desc": "The #1 Open Source Pentest Harness",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 6158,
+      "forks": 934,
+      "gained": 3738
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 14232,
+      "forks": 897,
+      "gained": 8807
+    },
+    {
+      "rank": 4,
+      "repo": "Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 20741,
+      "forks": 2813,
+      "gained": 2691
+    },
+    {
+      "rank": 5,
+      "repo": "deepseek-ai/3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "lang": "C++",
+      "color": "#f34b7d",
+      "stars": 12947,
+      "forks": 1356,
+      "gained": 2021
+    },
+    {
+      "rank": 6,
+      "repo": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 13733,
+      "forks": 1269,
+      "gained": 6164
+    },
+    {
+      "rank": 7,
+      "repo": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 14845,
+      "forks": 1082,
+      "gained": 3827
+    },
+    {
+      "rank": 8,
+      "repo": "sickn33/agentic-awesome-skills",
+      "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 55396,
+      "forks": 7939,
+      "gained": 3392
+    },
+    {
+      "rank": 9,
+      "repo": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 44238,
+      "forks": 6938,
+      "gained": 3586
+    },
+    {
+      "rank": 10,
+      "repo": "mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 30610,
+      "forks": 6866,
+      "gained": 1207
+    },
+    {
+      "rank": 11,
+      "repo": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 102617,
+      "forks": 14904,
+      "gained": 2782
+    },
+    {
+      "rank": 12,
+      "repo": "NVIDIA/garak",
+      "desc": "the LLM vulnerability scanner",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 13466,
+      "forks": 1969,
+      "gained": 2811
+    },
+    {
+      "rank": 13,
+      "repo": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 124445,
+      "forks": 8118,
+      "gained": 2331
+    },
+    {
+      "rank": 14,
+      "repo": "Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "lang": "Rust",
+      "color": "#dea584",
+      "stars": 39720,
+      "forks": 1294,
+      "gained": 11333
+    },
+    {
+      "rank": 15,
+      "repo": "Jakubantalik/transitions.dev",
+      "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "lang": "HTML",
+      "color": "#e34c26",
+      "stars": 8334,
+      "forks": 394,
+      "gained": 1165
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-26T17:42:39.489Z",
+  "updatedAt": "2026-12-27T18:06:33.738Z",
   "topN": 7,
   "weeks": [
     {
@@ -106,6 +106,21 @@
         "fastrepl/anarlog",
         "NVIDIA/garak",
         "HKUDS/Vibe-Trading"
+      ]
+    },
+    {
+      "id": "2026-W53",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "updatedAt": "2026-12-27T18:06:33.738Z",
+      "top": [
+        "google/GNM",
+        "openhackai/OpenHack",
+        "Leonxlnx/cinetic",
+        "Thysrael/Horizon",
+        "deepseek-ai/3FS",
+        "kalil0321/reverse-api-engineer",
+        "fastrepl/anarlog"
       ]
     }
   ],
@@ -451,53 +466,58 @@
     },
     "google/GNM": {
       "weeks": [
-        "2026-W52"
+        "2026-W52",
+        "2026-W53"
       ],
       "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 10108
+      "stars": 10475
     },
     "Leonxlnx/cinetic": {
       "weeks": [
-        "2026-W52"
+        "2026-W52",
+        "2026-W53"
       ],
       "bestRank": 2,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 13544
+      "stars": 14232
     },
     "kalil0321/reverse-api-engineer": {
       "weeks": [
-        "2026-W52"
+        "2026-W52",
+        "2026-W53"
       ],
       "bestRank": 3,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 12518
+      "stars": 13733
     },
     "deepseek-ai/3FS": {
       "weeks": [
-        "2026-W52"
+        "2026-W52",
+        "2026-W53"
       ],
       "bestRank": 4,
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 12869
+      "stars": 12947
     },
     "fastrepl/anarlog": {
       "weeks": [
-        "2026-W52"
+        "2026-W52",
+        "2026-W53"
       ],
       "bestRank": 5,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 14632
+      "stars": 14845
     },
     "NVIDIA/garak": {
       "weeks": [
@@ -518,6 +538,26 @@
       "color": "#3572A5",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "stars": 43889
+    },
+    "openhackai/OpenHack": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 2,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "The #1 Open Source Pentest Harness",
+      "stars": 6158
+    },
+    "Thysrael/Horizon": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 4,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": 20741
     }
   }
 }
