@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-27T18:06:33.738Z",
+  "updatedAt": "2026-12-28T22:35:50.295Z",
   "topN": 7,
   "weeks": [
     {
@@ -112,14 +112,14 @@
       "id": "2026-W53",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "updatedAt": "2026-12-27T18:06:33.738Z",
+      "updatedAt": "2026-12-28T22:35:50.295Z",
       "top": [
-        "google/GNM",
-        "openhackai/OpenHack",
-        "Leonxlnx/cinetic",
         "Thysrael/Horizon",
-        "deepseek-ai/3FS",
+        "google/GNM",
         "kalil0321/reverse-api-engineer",
+        "Leonxlnx/cinetic",
+        "deepseek-ai/3FS",
+        "openhackai/OpenHack",
         "fastrepl/anarlog"
       ]
     }
@@ -473,7 +473,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 10475
+      "stars": 11018
     },
     "Leonxlnx/cinetic": {
       "weeks": [
@@ -484,7 +484,7 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 14232
+      "stars": 15156
     },
     "kalil0321/reverse-api-engineer": {
       "weeks": [
@@ -495,7 +495,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 13733
+      "stars": 14652
     },
     "deepseek-ai/3FS": {
       "weeks": [
@@ -506,7 +506,7 @@
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 12947
+      "stars": 13044
     },
     "fastrepl/anarlog": {
       "weeks": [
@@ -517,7 +517,7 @@
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 14845
+      "stars": 15145
     },
     "NVIDIA/garak": {
       "weeks": [
@@ -539,25 +539,25 @@
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "stars": 43889
     },
-    "openhackai/OpenHack": {
-      "weeks": [
-        "2026-W53"
-      ],
-      "bestRank": 2,
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "desc": "The #1 Open Source Pentest Harness",
-      "stars": 6158
-    },
     "Thysrael/Horizon": {
       "weeks": [
         "2026-W53"
       ],
-      "bestRank": 4,
+      "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "stars": 20741
+      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 22574
+    },
+    "openhackai/OpenHack": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 6,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "The #1 Open Source Pentest Harness",
+      "stars": 6460
     }
   }
 }
