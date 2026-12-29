@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-28T22:35:50.295Z",
+  "updatedAt": "2026-12-29T20:03:44.692Z",
   "topN": 7,
   "weeks": [
     {
@@ -112,15 +112,15 @@
       "id": "2026-W53",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "updatedAt": "2026-12-28T22:35:50.295Z",
+      "updatedAt": "2026-12-29T20:03:44.692Z",
       "top": [
         "Thysrael/Horizon",
-        "google/GNM",
+        "NVIDIA/NOCA",
         "kalil0321/reverse-api-engineer",
+        "0x0funky/agent-sprite-forge",
+        "hacksider/Deep-Live-Cam",
         "Leonxlnx/cinetic",
-        "deepseek-ai/3FS",
-        "openhackai/OpenHack",
-        "fastrepl/anarlog"
+        "google/GNM"
       ]
     }
   ],
@@ -473,7 +473,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 11018
+      "stars": 11361
     },
     "Leonxlnx/cinetic": {
       "weeks": [
@@ -484,7 +484,7 @@
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 15156
+      "stars": 15712
     },
     "kalil0321/reverse-api-engineer": {
       "weeks": [
@@ -495,29 +495,27 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 14652
+      "stars": 15310
     },
     "deepseek-ai/3FS": {
       "weeks": [
-        "2026-W52",
-        "2026-W53"
+        "2026-W52"
       ],
       "bestRank": 4,
       "lang": "C++",
       "color": "#f34b7d",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 13044
+      "stars": 12869
     },
     "fastrepl/anarlog": {
       "weeks": [
-        "2026-W52",
-        "2026-W53"
+        "2026-W52"
       ],
       "bestRank": 5,
       "lang": "Rust",
       "color": "#dea584",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 15145
+      "stars": 14632
     },
     "NVIDIA/garak": {
       "weeks": [
@@ -547,17 +545,37 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 22574
+      "stars": 23627
     },
-    "openhackai/OpenHack": {
+    "NVIDIA/NOCA": {
       "weeks": [
         "2026-W53"
       ],
-      "bestRank": 6,
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "desc": "The #1 Open Source Pentest Harness",
-      "stars": 6460
+      "bestRank": 2,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 14446
+    },
+    "0x0funky/agent-sprite-forge": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 4,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 12775
+    },
+    "hacksider/Deep-Live-Cam": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 5,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 103212
     }
   }
 }
