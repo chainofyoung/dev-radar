@@ -2,8 +2,8 @@
   "week": "2026-W53",
   "start": "2026-12-28",
   "end": "2027-01-03",
-  "collectedOn": "2026-12-30",
-  "updatedAt": "2026-12-29T20:03:44.692Z",
+  "collectedOn": "2026-12-31",
+  "updatedAt": "2026-12-30T23:23:47.256Z",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -12,19 +12,19 @@
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 23627,
-      "forks": 3058,
-      "gained": 6163
+      "stars": 24547,
+      "forks": 3162,
+      "gained": 7285
     },
     {
       "rank": 2,
-      "repo": "NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "repo": "0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 14446,
-      "forks": 1303,
-      "gained": 7304
+      "stars": 14722,
+      "forks": 1186,
+      "gained": 5225
     },
     {
       "rank": 3,
@@ -32,159 +32,109 @@
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 15310,
-      "forks": 1438,
-      "gained": 7825
+      "stars": 16069,
+      "forks": 1490,
+      "gained": 8120
     },
     {
       "rank": 4,
-      "repo": "0x0funky/agent-sprite-forge",
-      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "repo": "NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 12775,
-      "forks": 1058,
-      "gained": 3153
+      "stars": 14957,
+      "forks": 1362,
+      "gained": 7007
     },
     {
       "rank": 5,
-      "repo": "hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 103212,
-      "forks": 14964,
-      "gained": 2978
-    },
-    {
-      "rank": 6,
-      "repo": "Leonxlnx/cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 15712,
-      "forks": 1009,
-      "gained": 6968
-    },
-    {
-      "rank": 7,
-      "repo": "google/GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 11361,
-      "forks": 1048,
-      "gained": 5340
-    },
-    {
-      "rank": 8,
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 175684,
-      "forks": 18179,
-      "gained": 8272
+      "stars": 176609,
+      "forks": 18246,
+      "gained": 8920
     },
     {
-      "rank": 9,
-      "repo": "mlflow/mlflow",
-      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 30848,
-      "forks": 6871,
-      "gained": 1426
-    },
-    {
-      "rank": 10,
-      "repo": "fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "color": "#dea584",
-      "stars": 15323,
-      "forks": 1114,
-      "gained": 2923
-    },
-    {
-      "rank": 11,
+      "rank": 6,
       "repo": "Panniantong/Agent-Reach",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 130066,
-      "forks": 11681,
-      "gained": 5726
+      "stars": 131231,
+      "forks": 11766,
+      "gained": 6938
     },
     {
-      "rank": 12,
-      "repo": "Gamer92000/echo-dot-assist",
-      "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "lang": "C",
-      "color": "#555555",
-      "stars": 4521,
-      "forks": 405,
-      "gained": 1556
-    },
-    {
-      "rank": 13,
-      "repo": "sergebulaev/linkedin-skills",
-      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 9370,
-      "forks": 1210,
-      "gained": 1953
-    },
-    {
-      "rank": 14,
-      "repo": "HKUDS/Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 44825,
-      "forks": 6999,
-      "gained": 3228
-    },
-    {
-      "rank": 15,
-      "repo": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "color": "#3572A5",
-      "stars": 30041,
-      "forks": 5293,
-      "gained": 5795
-    },
-    {
-      "rank": 16,
-      "repo": "anthropics/sandbox-runtime",
-      "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "lang": "TypeScript",
-      "color": "#3178c6",
-      "stars": 8734,
-      "forks": 780,
-      "gained": 1054
-    },
-    {
-      "rank": 17,
-      "repo": "google/or-tools",
-      "desc": "Google's Operations Research tools:",
-      "lang": "C++",
-      "color": "#f34b7d",
-      "stars": 16865,
-      "forks": 2812,
-      "gained": 1609
-    },
-    {
-      "rank": 18,
+      "rank": 7,
       "repo": "opendatalab/MinerU",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 89000,
-      "forks": 7191,
-      "gained": 2587
+      "stars": 89671,
+      "forks": 7225,
+      "gained": 3455
+    },
+    {
+      "rank": 8,
+      "repo": "sergebulaev/linkedin-skills",
+      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 9603,
+      "forks": 1230,
+      "gained": 2594
+    },
+    {
+      "rank": 9,
+      "repo": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 103544,
+      "forks": 14989,
+      "gained": 2906
+    },
+    {
+      "rank": 10,
+      "repo": "anhao/ai-pose-gallery-zh",
+      "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 13368,
+      "forks": 3393,
+      "gained": 2195
+    },
+    {
+      "rank": 11,
+      "repo": "Gamer92000/echo-dot-assist",
+      "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "lang": "C",
+      "color": "#555555",
+      "stars": 4690,
+      "forks": 422,
+      "gained": 1641
+    },
+    {
+      "rank": 12,
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "color": "#3572A5",
+      "stars": 32015,
+      "forks": 5632,
+      "gained": 7201
+    },
+    {
+      "rank": 13,
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "stars": 16351,
+      "forks": 1051,
+      "gained": 5743
     }
   ]
 }

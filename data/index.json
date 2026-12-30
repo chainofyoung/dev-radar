@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-29T20:03:44.692Z",
+  "updatedAt": "2026-12-30T23:23:47.256Z",
   "topN": 7,
   "weeks": [
     {
@@ -112,15 +112,15 @@
       "id": "2026-W53",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "updatedAt": "2026-12-29T20:03:44.692Z",
+      "updatedAt": "2026-12-30T23:23:47.256Z",
       "top": [
         "Thysrael/Horizon",
-        "NVIDIA/NOCA",
-        "kalil0321/reverse-api-engineer",
         "0x0funky/agent-sprite-forge",
-        "hacksider/Deep-Live-Cam",
-        "Leonxlnx/cinetic",
-        "google/GNM"
+        "kalil0321/reverse-api-engineer",
+        "NVIDIA/NOCA",
+        "nextlevelbuilder/ui-ux-pro-max-skill",
+        "Panniantong/Agent-Reach",
+        "opendatalab/MinerU"
       ]
     }
   ],
@@ -466,25 +466,23 @@
     },
     "google/GNM": {
       "weeks": [
-        "2026-W52",
-        "2026-W53"
+        "2026-W52"
       ],
       "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 11361
+      "stars": 10108
     },
     "Leonxlnx/cinetic": {
       "weeks": [
-        "2026-W52",
-        "2026-W53"
+        "2026-W52"
       ],
       "bestRank": 2,
       "lang": "TypeScript",
       "color": "#3178c6",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 15712
+      "stars": 13544
     },
     "kalil0321/reverse-api-engineer": {
       "weeks": [
@@ -495,7 +493,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 15310
+      "stars": 16069
     },
     "deepseek-ai/3FS": {
       "weeks": [
@@ -545,37 +543,57 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 23627
+      "stars": 24547
     },
-    "NVIDIA/NOCA": {
+    "0x0funky/agent-sprite-forge": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 2,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": 14446
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 14722
     },
-    "0x0funky/agent-sprite-forge": {
+    "NVIDIA/NOCA": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 4,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 12775
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 14957
     },
-    "hacksider/Deep-Live-Cam": {
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 5,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "stars": 103212
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 176609
+    },
+    "Panniantong/Agent-Reach": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 6,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 131231
+    },
+    "opendatalab/MinerU": {
+      "weeks": [
+        "2026-W53"
+      ],
+      "bestRank": 7,
+      "lang": "Python",
+      "color": "#3572A5",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 89671
     }
   }
 }
