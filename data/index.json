@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-30T23:23:47.256Z",
+  "updatedAt": "2026-12-31T19:56:18.925Z",
   "topN": 7,
   "weeks": [
     {
@@ -112,15 +112,15 @@
       "id": "2026-W53",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "updatedAt": "2026-12-30T23:23:47.256Z",
+      "updatedAt": "2026-12-31T19:56:18.925Z",
       "top": [
         "Thysrael/Horizon",
         "0x0funky/agent-sprite-forge",
         "kalil0321/reverse-api-engineer",
-        "NVIDIA/NOCA",
-        "nextlevelbuilder/ui-ux-pro-max-skill",
+        "opendatalab/MinerU",
         "Panniantong/Agent-Reach",
-        "opendatalab/MinerU"
+        "BitterSecurity/Decepticon",
+        "nextlevelbuilder/ui-ux-pro-max-skill"
       ]
     }
   ],
@@ -365,13 +365,14 @@
     "BitterSecurity/Decepticon": {
       "weeks": [
         "2026-W50",
-        "2026-W51"
+        "2026-W51",
+        "2026-W53"
       ],
       "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 20407
+      "stars": 33049
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -493,7 +494,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 16069
+      "stars": 17117
     },
     "deepseek-ai/3FS": {
       "weeks": [
@@ -543,7 +544,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 24547
+      "stars": 24916
     },
     "0x0funky/agent-sprite-forge": {
       "weeks": [
@@ -553,47 +554,37 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 14722
+      "stars": 15829
     },
-    "NVIDIA/NOCA": {
+    "opendatalab/MinerU": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 4,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": 14957
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 90447
     },
-    "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "Panniantong/Agent-Reach": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 5,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 176609
-    },
-    "Panniantong/Agent-Reach": {
-      "weeks": [
-        "2026-W53"
-      ],
-      "bestRank": 6,
-      "lang": "Python",
-      "color": "#3572A5",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 131231
+      "stars": 131728
     },
-    "opendatalab/MinerU": {
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 7,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 89671
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 177277
     }
   }
 }
