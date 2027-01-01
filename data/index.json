@@ -1,6 +1,6 @@
 {
   "since": "2026-11-11",
-  "updatedAt": "2026-12-31T19:56:18.925Z",
+  "updatedAt": "2027-01-01T19:56:51.688Z",
   "topN": 7,
   "weeks": [
     {
@@ -112,15 +112,15 @@
       "id": "2026-W53",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "updatedAt": "2026-12-31T19:56:18.925Z",
+      "updatedAt": "2027-01-01T19:56:51.688Z",
       "top": [
-        "Thysrael/Horizon",
         "0x0funky/agent-sprite-forge",
-        "kalil0321/reverse-api-engineer",
+        "Thysrael/Horizon",
         "opendatalab/MinerU",
-        "Panniantong/Agent-Reach",
+        "kalil0321/reverse-api-engineer",
         "BitterSecurity/Decepticon",
-        "nextlevelbuilder/ui-ux-pro-max-skill"
+        "Panniantong/Agent-Reach",
+        "anhao/ai-pose-gallery-zh"
       ]
     }
   ],
@@ -372,7 +372,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 33049
+      "stars": 33969
     },
     "langbot-app/LangBot": {
       "weeks": [
@@ -494,7 +494,7 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 17117
+      "stars": 18170
     },
     "deepseek-ai/3FS": {
       "weeks": [
@@ -536,55 +536,55 @@
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "stars": 43889
     },
-    "Thysrael/Horizon": {
+    "0x0funky/agent-sprite-forge": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 1,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 24916
+      "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C",
+      "stars": 16611
     },
-    "0x0funky/agent-sprite-forge": {
+    "Thysrael/Horizon": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 2,
       "lang": "Python",
       "color": "#3572A5",
-      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 15829
+      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 25236
     },
     "opendatalab/MinerU": {
       "weeks": [
         "2026-W53"
       ],
-      "bestRank": 4,
+      "bestRank": 3,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 90447
+      "stars": 90972
     },
     "Panniantong/Agent-Reach": {
       "weeks": [
         "2026-W53"
       ],
-      "bestRank": 5,
+      "bestRank": 6,
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 131728
+      "stars": 132138
     },
-    "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "anhao/ai-pose-gallery-zh": {
       "weeks": [
         "2026-W53"
       ],
       "bestRank": 7,
-      "lang": "Python",
-      "color": "#3572A5",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 177277
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Q",
+      "stars": 13983
     }
   }
 }
